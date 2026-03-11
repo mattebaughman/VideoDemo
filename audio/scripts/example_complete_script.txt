@@ -1,0 +1,18 @@
+Fusion energy holds the promise of nearly unlimited, safe, reliable power. Progress toward achieving a confined plasma and net energy production requires overcoming complex physics and engineering challenges, and has been held back by the expense of experimental campaigns and the computational intensity of numerical simulations that run for days on the largest supercomputers. With advanced AI and HPC, we can now accelerate progress by jointly leveraginge terabytes of varied experimental and computational data to produce results in seconds with our fusion foundation model, IGNOS. 
+
+We started with two separate multi-modal AI models for fusion energy: HELIOS, a multi-frequency flow-matching model trained on experimental data and aimed at diagnostics imputation, and MATEY, a multi-scale multi-modal transformer model trained on simulations and designed for fast plasma-state evolution. Following the Genesis Mission launch, we have broadened their capabilities and training to include overlapping machine configurations and plasma conditions, and integrated them using a scalable agentic orchestrator to create the IGNOS foundation model.
+
+By unifying these techniques of modern machine learning, IGNOS can tackle previously inaccessible problems orders-of-magnitude faster than traditional simulations, enabling rapid screening and refinement of potential experiments, real-time control of fusion devices, and the optimal design of future reactors by the national laboratories and the private fusion industry. 
+
+
+
+Here, we use IGNOS to optimize the temperature profile inside a fusion device. The model can rapidly evaluate the frequency and intensity of large-scale oscillations that can damage the device, rejecting unsuitable plasma state profiles. Acceptable profiles are then fed through a detailed model for the plasma edge and scrape-off layer to produce realistic maps of this important region, evaluating whether the temperature at the vessel wall is below the threshold for material damage. The best profiles — those that produce the most fusion power while satisfying the safety constraints — spawn multiple perturbed secondary profiles, which are passed back through the evaluation loop, eventually reaching an optimal, safe plasma distribution. 	
+
+The workflow is coordinated by agents and deployed on the American Science Cloud. Our GUI allows experiment specification and launch, and provides live updates of temperature profiles and diagnostics. Even at this stage, the workflow already shows a major speedup over traditional simulation approaches, with single profiles generated and evaluated in under a minute on a single GPU, in comparison to weeks or months with traditional simulation tools.
+
+
+
+IGNOS uses Genesis-aligned capabilities for workflow coordination, data standardization and ingestion, scalable runtime services, and agentic capabilities. Benchmark-driven evaluation is provided through our FusionBench framework. Genesis infrastructure (AmSC) integration includes data preparation across experimental and simulation sources, workflow best practices, and at-scale and model services. For example, with AmSC’s at-scale services, we expect a 10x training speedup in the next stage of IGNOS development using a new sparse attention algorithm.	
+
+What comes next is broadened workflow applicability via an LLM-based agentic orchestration layer, model training on the full range of available experimental and simulation data, and augmenting capabilities by coupling IGNOS with the NSTX-U digital twin (an AmSC-FES project), the Fusion Knowledge Agent, and multi-fidelity and multi-physics simulation codes.
+
