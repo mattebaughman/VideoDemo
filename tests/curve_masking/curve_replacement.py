@@ -1,3 +1,6 @@
+### Can re-run with different quality settings with
+### $> manim -q[l|m|h|p|k] curve_replacement.py
+
 from manim import *
 import numpy as np
 
