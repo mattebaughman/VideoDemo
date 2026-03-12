@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/IgnosFormation/194442126_3738148281_223132457.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/IgnosFormation/195460702_3149413020_1030484471.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/IgnosFormation/195460702_1204033997_1307554004.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/IgnosFormation/195460702_504881653_274042062.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/IgnosFormation/195460702_1796432804_1073107471.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/IgnosFormation/195460702_1754310298_3507579738.mp4'

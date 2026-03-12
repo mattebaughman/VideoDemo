@@ -1,0 +1,74 @@
+# IGNOS Fusion Demo Configuration
+# Defines all video segments, sources, and timing.
+
+title: "IGNOS Fusion Energy Demo"
+output_filename: "ignos_demo"
+
+quality_presets:
+  low:
+    height: 480
+    width: 854
+    fps: 15
+    folder: "480p15"
+  medium:
+    height: 720
+    width: 1280
+    fps: 30
+    folder: "720p30"
+  high:
+    height: 1080
+    width: 1920
+    fps: 60
+    folder: "1080p60"
+  4k:
+    height: 2160
+    width: 3840
+    fps: 60
+    folder: "2160p60"
+
+# Video segments in order (total ~135s)
+segments:
+  - name: "title_intro"
+    type: animation
+    source: "media/videos/{dir}/TitleIntro_{suffix}.mp4"
+    duration: 7
+
+  - name: "tokamak_challenge"
+    type: video
+    source: "/tmp/fusion_build/tokamak_composite_{suffix}.mp4"
+    duration: 10
+
+  - name: "two_models"
+    type: animation
+    source: "media/videos/{dir}/TwoModelsIntro_{suffix}.mp4"
+    duration: 13
+
+  - name: "ignos_formation"
+    type: animation
+    source: "media/videos/{dir}/IgnosFormation_{suffix}.mp4"
+    duration: 7
+
+  - name: "workflow_walkthrough"
+    type: animation
+    source: "media/videos/{dir}/WorkflowWalkthrough_{suffix}.mp4"
+    duration: 18
+
+  - name: "profile_evolution"
+    type: animation
+    source: "media/videos/{dir}/ProfileEvolution_{suffix}.mp4"
+    duration: 20
+
+  - name: "gui_demo"
+    type: video
+    source: "placeholder/gui_demo.mp4"
+    duration: 35
+
+  - name: "results_genesis"
+    type: animation
+    source: "media/videos/{dir}/ResultsGenesis_{suffix}.mp4"
+    duration: 13
+
+  - name: "closing"
+    type: animation
+    source: "media/videos/{dir}/ClosingSlide_{suffix}.mp4"
+    duration: 12

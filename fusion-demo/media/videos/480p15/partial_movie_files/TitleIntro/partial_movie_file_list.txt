@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TitleIntro/194442126_845900475_2837956037.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TitleIntro/195460702_1260377523_2122770624.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TitleIntro/195460702_3952112774_2919905218.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TitleIntro/195460702_1218579536_790331524.mp4'

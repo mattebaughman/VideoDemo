@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TokamakTextOverlay/1584795214_1754310298_3029194287.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TokamakTextOverlay/4072820271_1087310635_1758375406.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TokamakTextOverlay/4072820271_2704686740_3955800195.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TokamakTextOverlay/4072820271_314227750_141205064.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TokamakTextOverlay/4072820271_3827236560_1138135853.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TokamakTextOverlay/4072820271_2704686740_3473181688.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TokamakTextOverlay/4072820271_1729838508_1281927097.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TokamakTextOverlay/4072820271_2486444791_3148937475.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TokamakTextOverlay/4072820271_717689341_3812280213.mp4'

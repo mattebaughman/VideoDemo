@@ -1,0 +1,12 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/194442126_784274906_223132457.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_3135797424_274095332.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_1168495638_2858025341.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_1062484957_82620180.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_60213941_3424165522.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_3201849554_3482368044.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_3972500618_1941082855.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_1754310298_3753590330.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_2638518695_537354542.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_1106624025_2590599548.mp4'
+file 'file:/Users/mbaughma/VideoDemo/fusion-demo/media/videos/480p15/partial_movie_files/TwoModelsIntro/195460702_3201849554_2948603667.mp4'
